@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>Mandap Book: Find & Book Wedding Venues, Halls, and Pavilions</title>
+    <meta name="description" content="Discover and book the perfect venue for your wedding, party, or event on Mandap Book. Search top-rated mandaps, halls, and pavilions in your city, check availability, and book online." />
+    <meta name="keywords" content="mandap booking, wedding venues, party halls, event spaces, pavilion booking, function halls, Pune, Mumbai" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://mandapbook.com/" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://mandapbook.com/" />
+    <meta property="og:title" content="Mandap Book: Find & Book Wedding Venues" />
+    <meta property="og:description" content="Search top-rated mandaps, halls, and pavilions in your city, check availability, and book online." />
+    <meta property="og:image" content="https://picsum.photos/id/1018/1200/630" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://mandapbook.com/" />
+    <meta property="twitter:title" content="Mandap Book: Find & Book Wedding Venues" />
+    <meta property="twitter:description" content="Search top-rated mandaps, halls, and pavilions in your city, check availability, and book online." />
+    <meta property="twitter:image" content="https://picsum.photos/id/1018/1200/630" />
+    
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#EA580C" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+      }
+    </style>
+    <!-- PDF Generation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.23/jspdf.plugin.autotable.min.js"></script>
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "name": "Mandap Book",
+          "url": "https://mandapbook.com/",
+          "logo": "https://picsum.photos/seed/mandapbook-512/512/512",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+91-8767244752",
+            "contactType": "customer service"
+          },
+          "sameAs": [
+            "https://www.facebook.com/mandapbook",
+            "https://www.twitter.com/mandapbook",
+            "https://www.instagram.com/mandapbook"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "name": "Mandap Book",
+          "url": "https://mandapbook.com/",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://mandapbook.com/#/search?city={search_term_string}"
+            },
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Service",
+          "serviceType": "Venue Booking",
+          "provider": {
+            "@type": "Organization",
+            "name": "Mandap Book"
+          },
+          "areaServed": {
+            "@type": "Country",
+            "name": "IN"
+          },
+          "description": "Online booking service for wedding venues, party halls, mandaps, and pavilions for various events and functions.",
+          "name": "Event Venue Booking Service"
+        }
+      ]
+    }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.8.2"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
